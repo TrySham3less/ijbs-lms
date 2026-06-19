@@ -1,4 +1,0 @@
-admin@company.local: admin123
-hr@company.local: hr123
-manager@company.local:manager123
-alex@company.local:alex123
