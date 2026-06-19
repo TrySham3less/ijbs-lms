@@ -1,0 +1,25 @@
+{
+  "name": "moodle-personnel-training",
+  "version": "1.0.0",
+  "description": "Информационная система обучения персонала ИжБС для производства БПЛА на Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "seed": "node scripts/seed-ijbs-data.js",
+    "backup": "node scripts/backup-data.js"
+  },
+  "keywords": [
+    "moodle",
+    "training",
+    "nodejs",
+    "hr",
+    "lms"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
